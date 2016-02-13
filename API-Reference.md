@@ -190,3 +190,10 @@ Other names for the wiki entry.
 
 ###creator_name
 The username of the user who created the wiki page.
+
+##Methods
+###`update_title(self, title)`
+Replaces the title of the wiki entry with `title`.
+
+###`update_body(self, body)`
+Replaces the body of the wiki entry with `body`.
