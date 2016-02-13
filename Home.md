@@ -1,0 +1,7 @@
+Welcome to the Lamia wiki!
+
+Lamia is a Python wrapper for the API of Danbooru, an anime-focused imageboard website.
+
+##Changelog
+###Version 0.1
+First public release. Has functions for dmails, wiki entries, and image posts. This version hasn't been thoroughly tested as of yet and, as such, isn't considered stable.
