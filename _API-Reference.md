@@ -1,0 +1,1 @@
+Danbooru has a few different API Objects.
