@@ -157,5 +157,36 @@ A boolean that indicates if the message has been read.
 A boolean that indicates if the message has been deleted.
 
 ##Methods
-###delete_msg(self)
+###`delete_msg(self)`
 Deletes the message from your inbox. You cannot access it on web anymore and cannot access some variables through the API.
+
+#The entry Object
+This represents a wiki entry on Danbooru.
+
+##Variables
+###id_number
+The ID of the wiki entry.
+
+###created_at
+When the wiki page was created.
+
+###last_update
+When the wiki page was last updated.
+
+###title
+The title of the wiki page.
+
+###body
+The content of the wiki page.
+
+###creator_id
+The ID of the user who created the wiki page.
+
+###is_locked
+A boolean representing whether the page is locked or not.
+
+###other_names
+Other names for the wiki entry.
+
+###creator_name
+The username of the user who created the wiki page.
